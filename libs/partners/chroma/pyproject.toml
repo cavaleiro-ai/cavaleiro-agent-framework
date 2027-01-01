@@ -49,11 +49,11 @@ test = [
 ]
 test_integration = []
 lint = [
-    "ruff>=0.13.1,<0.14.0",
+    "ruff>=0.13.1,<0.18.0",
 ]
 dev = []
 typing = [
-    "mypy>=2.1.0,<2.2.0",
+    "mypy>=2.1.0,<2.6.0",
     "types-requests>=2.31.0,<3.0.0",
 ]
 
