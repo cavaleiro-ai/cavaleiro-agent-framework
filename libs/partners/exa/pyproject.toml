@@ -45,11 +45,11 @@ test = [
     "syrupy>=5.0.0,<6.0.0",
     "langchain-tests>=1.1.9,<2.0.0",
 ]
-lint = ["ruff>=0.13.1,<0.14.0"]
+lint = ["ruff>=0.13.1,<0.18.0"]
 dev = []
 test_integration = []
 typing = [
-    "mypy>=2.1.0,<2.2.0",
+    "mypy>=2.1.0,<2.6.0",
 ]
 
 
