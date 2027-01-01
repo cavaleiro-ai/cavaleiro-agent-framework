@@ -46,7 +46,7 @@ test = [
     "pytest-xdist>=3.6.1,<4.0.0",
     "docarray>=0.32.1,<1.0.0",
     "freezegun>=1.2.2,<2.0.0",
-    "syrupy>=5.0.0,<6.0.0",
+    "syrupy>=5.0.0,<7.0.0",
     "langchain-tests>=1.1.9,<2.0.0",
 ]
 test_integration = []
